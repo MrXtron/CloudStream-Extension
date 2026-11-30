@@ -86,6 +86,26 @@
         "fileHash": "sha256-301a62665551f50d9dd59a3837b3b0acd413d3a0c7d57347dfbf488bd9e48b5e"
     },
     {
+        "url": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/builds/JioTVPlus.cs3",
+        "status": 1,
+        "version": 4,
+        "name": "JioTVPlus",
+        "internalName": "JioTVPlus",
+        "authors": [
+            "Xtron"
+        ],
+        "description": "JioTV+ Live TV",
+        "fileSize": 155697,
+        "repositoryUrl": "https://github.com/MrXtron/CloudStream-Extension",
+        "language": "hi",
+        "tvTypes": [
+            "Live"
+        ],
+        "iconUrl": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/refs/heads/main/Files/Icons/JioTVPlus.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-4e26bb5a7c2d254575c113258e173c033b40e1e5f6ce8da030300a730d3f5f26"
+    },
+    {
         "url": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/builds/MicroTV.cs3",
         "status": 1,
         "version": 4,
