@@ -279,14 +279,14 @@
     {
         "url": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/builds/XtronPlay.cs3",
         "status": 1,
-        "version": 26,
+        "version": 27,
         "name": "XtronPlay",
         "internalName": "XtronPlay",
         "authors": [
             "Xtron"
         ],
         "description": "All-in-One Premium Stream Engine for Netflix, Prime Video, Hotstar, and Disney Studio Universes.",
-        "fileSize": 182804,
+        "fileSize": 207158,
         "repositoryUrl": "https://github.com/MrXtron/CloudStream-Extension",
         "language": "hi",
         "tvTypes": [
@@ -295,19 +295,19 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/refs/heads/main/Files/Icons/XtronPlay.png",
         "apiVersion": 1,
-        "fileHash": "sha256-bea7b7ae003e0f8c7fa22d83dc30c4baf3e9a34c8eb965650e1c576ccddfe481"
+        "fileHash": "sha256-cd036d351d5531be54e1e602f35a8e6844d6dfd78543f1ea31985d26f6d15e10"
     },
     {
         "url": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/builds/XtronPlayMobile.cs3",
         "status": 1,
-        "version": 19,
+        "version": 21,
         "name": "XtronPlayMobile",
         "internalName": "XtronPlayMobile",
         "authors": [
             "Xtron"
         ],
         "description": "Premium Stream Engine (Mobile Version) for Netflix, Prime Video, Hotstar, and Disney Studio Universes.",
-        "fileSize": 169563,
+        "fileSize": 193883,
         "repositoryUrl": "https://github.com/MrXtron/CloudStream-Extension",
         "language": "hi",
         "tvTypes": [
@@ -316,7 +316,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/refs/heads/main/Files/Icons/XtronPlayM.png",
         "apiVersion": 1,
-        "fileHash": "sha256-7fab0e7f06760ab7eddf90af0ba2bb24de24aa84c7a628686d3bcf5cf564b693"
+        "fileHash": "sha256-3591e8f1b58ad78b9cf8536058de665abbcc833ef3c67cc77ee9d8ca2303921b"
     },
     {
         "url": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/builds/XtronTV.cs3",
