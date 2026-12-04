@@ -86,16 +86,16 @@
         "fileHash": "sha256-301a62665551f50d9dd59a3837b3b0acd413d3a0c7d57347dfbf488bd9e48b5e"
     },
     {
-        "url": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/builds/JioTVPlus.cs3",
+        "url": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/builds/JioTV+.cs3",
         "status": 1,
         "version": 4,
-        "name": "JioTVPlus",
-        "internalName": "JioTVPlus",
+        "name": "JioTV+",
+        "internalName": "JioTV+",
         "authors": [
             "Xtron"
         ],
         "description": "JioTV+ Live TV",
-        "fileSize": 155697,
+        "fileSize": 155698,
         "repositoryUrl": "https://github.com/MrXtron/CloudStream-Extension",
         "language": "hi",
         "tvTypes": [
@@ -103,7 +103,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/refs/heads/main/Files/Icons/JioTVPlus.png",
         "apiVersion": 1,
-        "fileHash": "sha256-4e26bb5a7c2d254575c113258e173c033b40e1e5f6ce8da030300a730d3f5f26"
+        "fileHash": "sha256-8c717227017b99c0ac670a9e2ac0616f8fd9e193f8c320087ce1e954f074ca62"
     },
     {
         "url": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/builds/MicroTV.cs3",
@@ -129,14 +129,14 @@
     {
         "url": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/builds/MovieBox.cs3",
         "status": 1,
-        "version": 60,
+        "version": 61,
         "name": "MovieBox",
         "internalName": "MovieBox",
         "authors": [
             "Xtron"
         ],
         "description": "Multi Language Movies and Series Provider",
-        "fileSize": 299533,
+        "fileSize": 300553,
         "repositoryUrl": "https://github.com/MrXtron/CloudStream-Extension",
         "language": "hi",
         "tvTypes": [
@@ -145,7 +145,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/refs/heads/main/Files/Icons/MovieBox.png",
         "apiVersion": 1,
-        "fileHash": "sha256-294c56ed3381b6807de58ce83a99a9eb37efe8772e18be8dd0bc8fb140190f41"
+        "fileHash": "sha256-18e33afad880c8dc8d44872543f90f06daa07dbf514ed22704fa2a89598d4876"
     },
     {
         "url": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/builds/MovieBoxWeb.cs3",
@@ -299,14 +299,14 @@
     {
         "url": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/builds/XtronPlay.cs3",
         "status": 1,
-        "version": 27,
+        "version": 28,
         "name": "XtronPlay",
         "internalName": "XtronPlay",
         "authors": [
             "Xtron"
         ],
         "description": "All-in-One Premium Stream Engine for Netflix, Prime Video, Hotstar, and Disney Studio Universes.",
-        "fileSize": 207158,
+        "fileSize": 208070,
         "repositoryUrl": "https://github.com/MrXtron/CloudStream-Extension",
         "language": "hi",
         "tvTypes": [
@@ -315,19 +315,19 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/refs/heads/main/Files/Icons/XtronPlay.png",
         "apiVersion": 1,
-        "fileHash": "sha256-cd036d351d5531be54e1e602f35a8e6844d6dfd78543f1ea31985d26f6d15e10"
+        "fileHash": "sha256-81087bff7e843cc4b895131bd36abdb74c4e4f8e8e20b4947061ce527915ef12"
     },
     {
         "url": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/builds/XtronPlayMobile.cs3",
         "status": 1,
-        "version": 21,
+        "version": 23,
         "name": "XtronPlayMobile",
         "internalName": "XtronPlayMobile",
         "authors": [
             "Xtron"
         ],
         "description": "Premium Stream Engine (Mobile Version) for Netflix, Prime Video, Hotstar, and Disney Studio Universes.",
-        "fileSize": 193883,
+        "fileSize": 193915,
         "repositoryUrl": "https://github.com/MrXtron/CloudStream-Extension",
         "language": "hi",
         "tvTypes": [
@@ -336,7 +336,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/refs/heads/main/Files/Icons/XtronPlayM.png",
         "apiVersion": 1,
-        "fileHash": "sha256-3591e8f1b58ad78b9cf8536058de665abbcc833ef3c67cc77ee9d8ca2303921b"
+        "fileHash": "sha256-f23a04c9229866eda38340758ecdd22bd3058c39260281decc707df8947f2f14"
     },
     {
         "url": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/builds/XtronTV.cs3",
