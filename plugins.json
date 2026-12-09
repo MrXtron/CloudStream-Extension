@@ -349,7 +349,7 @@
             "parmod19"
         ],
         "description": "Ultimate hub for Indian Hindi Daily Soaps & Dramas",
-        "fileSize": 219527,
+        "fileSize": 219582,
         "repositoryUrl": "https://github.com/MrXtron/CloudStream-Extension",
         "language": "hi",
         "tvTypes": [
@@ -357,6 +357,6 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/refs/heads/main/Files/Icons/XtronTV.png",
         "apiVersion": 1,
-        "fileHash": "sha256-2406f932db9441ee9b3be6d8bb76cc476ed06cfbe8f1bb30cdd59dc56872dba7"
+        "fileHash": "sha256-9902eaaec9270266f35765008b325f31b4a27e0e50df3dbeec9d09bd12ebe08f"
     }
 ]
