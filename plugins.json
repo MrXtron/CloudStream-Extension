@@ -299,14 +299,14 @@
     {
         "url": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/builds/XtronPlay.cs3",
         "status": 1,
-        "version": 28,
+        "version": 29,
         "name": "XtronPlay",
         "internalName": "XtronPlay",
         "authors": [
             "Xtron"
         ],
         "description": "All-in-One Premium Stream Engine for Netflix, Prime Video, Hotstar, and Disney Studio Universes.",
-        "fileSize": 208070,
+        "fileSize": 207897,
         "repositoryUrl": "https://github.com/MrXtron/CloudStream-Extension",
         "language": "hi",
         "tvTypes": [
@@ -315,19 +315,19 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/refs/heads/main/Files/Icons/XtronPlay.png",
         "apiVersion": 1,
-        "fileHash": "sha256-81087bff7e843cc4b895131bd36abdb74c4e4f8e8e20b4947061ce527915ef12"
+        "fileHash": "sha256-0a9a25afc2182f1d5c54d19e091c834fa859b903cda2220584b23de9b39efa1b"
     },
     {
         "url": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/builds/XtronPlayMobile.cs3",
         "status": 1,
-        "version": 23,
+        "version": 24,
         "name": "XtronPlayMobile",
         "internalName": "XtronPlayMobile",
         "authors": [
             "Xtron"
         ],
         "description": "Premium Stream Engine (Mobile Version) for Netflix, Prime Video, Hotstar, and Disney Studio Universes.",
-        "fileSize": 193915,
+        "fileSize": 193919,
         "repositoryUrl": "https://github.com/MrXtron/CloudStream-Extension",
         "language": "hi",
         "tvTypes": [
@@ -336,12 +336,12 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/refs/heads/main/Files/Icons/XtronPlayM.png",
         "apiVersion": 1,
-        "fileHash": "sha256-f23a04c9229866eda38340758ecdd22bd3058c39260281decc707df8947f2f14"
+        "fileHash": "sha256-4fa59e2219890525f87deccd74ea1c168f1f6eb0a509eb1a373cb12f5702870b"
     },
     {
         "url": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/builds/XtronTV.cs3",
         "status": 1,
-        "version": 35,
+        "version": 36,
         "name": "XtronTV",
         "internalName": "XtronTV",
         "authors": [
@@ -349,7 +349,7 @@
             "parmod19"
         ],
         "description": "Ultimate hub for Indian Hindi Daily Soaps & Dramas",
-        "fileSize": 222428,
+        "fileSize": 219527,
         "repositoryUrl": "https://github.com/MrXtron/CloudStream-Extension",
         "language": "hi",
         "tvTypes": [
@@ -357,6 +357,6 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/refs/heads/main/Files/Icons/XtronTV.png",
         "apiVersion": 1,
-        "fileHash": "sha256-e60221da5b273e3b3d2485a47b78ac3c0458c50617cdb74a7a881c42c5a966de"
+        "fileHash": "sha256-2406f932db9441ee9b3be6d8bb76cc476ed06cfbe8f1bb30cdd59dc56872dba7"
     }
 ]
