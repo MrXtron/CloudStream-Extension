@@ -297,6 +297,28 @@
         "fileHash": "sha256-6faa225e033819cbd4e140c2e1e375bce5c78d0f5f00c3abb3357f3da2c425f5"
     },
     {
+        "url": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/builds/XtroHub.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "XtroHub",
+        "internalName": "XtroHub",
+        "authors": [
+            "Xtron"
+        ],
+        "description": "Premium Hub for Movies, WebSeries & Anime/Cartoons",
+        "fileSize": 204857,
+        "repositoryUrl": "https://github.com/MrXtron/CloudStream-Extension",
+        "language": "hi",
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime"
+        ],
+        "iconUrl": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/refs/heads/main/Files/Icons/XtroHub.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-90027f33dda91e4045f5ac4663456277c8976b4892e41787e54f067387b11033"
+    },
+    {
         "url": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/builds/XtronPlay.cs3",
         "status": 1,
         "version": 29,
