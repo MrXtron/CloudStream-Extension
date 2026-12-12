@@ -299,14 +299,14 @@
     {
         "url": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/builds/XtroHub.cs3",
         "status": 1,
-        "version": 1,
+        "version": 3,
         "name": "XtroHub",
         "internalName": "XtroHub",
         "authors": [
             "Xtron"
         ],
         "description": "Premium Hub for Movies, WebSeries & Anime/Cartoons",
-        "fileSize": 204857,
+        "fileSize": 208959,
         "repositoryUrl": "https://github.com/MrXtron/CloudStream-Extension",
         "language": "hi",
         "tvTypes": [
@@ -316,7 +316,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/refs/heads/main/Files/Icons/XtroHub.png",
         "apiVersion": 1,
-        "fileHash": "sha256-90027f33dda91e4045f5ac4663456277c8976b4892e41787e54f067387b11033"
+        "fileHash": "sha256-a90a2355f0edd914e6ee20fa75caa7986b057555590034b4ac46eec1e5205e71"
     },
     {
         "url": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/builds/XtronPlay.cs3",
@@ -363,7 +363,7 @@
     {
         "url": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/builds/XtronTV.cs3",
         "status": 1,
-        "version": 37,
+        "version": 38,
         "name": "XtronTV",
         "internalName": "XtronTV",
         "authors": [
@@ -371,7 +371,7 @@
             "parmod19"
         ],
         "description": "Ultimate hub for Indian Hindi Daily Soaps & Dramas",
-        "fileSize": 217906,
+        "fileSize": 217905,
         "repositoryUrl": "https://github.com/MrXtron/CloudStream-Extension",
         "language": "hi",
         "tvTypes": [
@@ -379,6 +379,6 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/refs/heads/main/Files/Icons/XtronTV.png",
         "apiVersion": 1,
-        "fileHash": "sha256-e17de4e94a5e947e4670c4c8c23750ee05c1fce588cfdfcf537fa979508a52ab"
+        "fileHash": "sha256-fd8d790503632102b0079230da6606111167f83051a22884ad6d9e0cccf51057"
     }
 ]
