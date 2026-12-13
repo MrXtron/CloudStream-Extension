@@ -192,14 +192,14 @@
     {
         "url": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/builds/MultiMovies.cs3",
         "status": 1,
-        "version": 32,
+        "version": 33,
         "name": "MultiMovies",
         "internalName": "MultiMovies",
         "authors": [
             "Xtron"
         ],
         "description": "Indian Multi-language HD Provider",
-        "fileSize": 178174,
+        "fileSize": 186956,
         "repositoryUrl": "https://github.com/MrXtron/CloudStream-Extension",
         "language": "hi",
         "tvTypes": [
@@ -209,7 +209,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/refs/heads/main/Files/Icons/MultiMoviesProvider.png",
         "apiVersion": 1,
-        "fileHash": "sha256-3a1a108dd26f77345423fc461f91e30364054db119851a495182875349beeedf"
+        "fileHash": "sha256-d988eeb1a8c9bc007700af56999cbddbb7e43b43e3fccb534f69f01dad563913"
     },
     {
         "url": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/builds/RadioIndia.cs3",
@@ -299,24 +299,23 @@
     {
         "url": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/builds/XtroHub.cs3",
         "status": 1,
-        "version": 3,
+        "version": 4,
         "name": "XtroHub",
         "internalName": "XtroHub",
         "authors": [
             "Xtron"
         ],
-        "description": "Premium Hub for Movies, WebSeries & Anime/Cartoons",
-        "fileSize": 208959,
+        "description": "Premium Hub for Movies, WebSeries & Anime/Cartoons.",
+        "fileSize": 221189,
         "repositoryUrl": "https://github.com/MrXtron/CloudStream-Extension",
         "language": "hi",
         "tvTypes": [
             "Movie",
-            "TvSeries",
-            "Anime"
+            "TvSeries"
         ],
         "iconUrl": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/refs/heads/main/Files/Icons/XtroHub.png",
         "apiVersion": 1,
-        "fileHash": "sha256-a90a2355f0edd914e6ee20fa75caa7986b057555590034b4ac46eec1e5205e71"
+        "fileHash": "sha256-d19dfdd2299f25ed7d48438a0fbe0215a01f3130a240e048cd5fd61fc2d79572"
     },
     {
         "url": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/builds/XtronPlay.cs3",
