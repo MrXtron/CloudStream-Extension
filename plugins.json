@@ -52,7 +52,7 @@
         "authors": [
             "Xtron"
         ],
-        "fileSize": 185682,
+        "fileSize": 185000,
         "repositoryUrl": "https://github.com/MrXtron/CloudStream-Extension",
         "language": "hi",
         "tvTypes": [
@@ -62,7 +62,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/refs/heads/main/Files/Icons/HDHUB.png",
         "apiVersion": 1,
-        "fileHash": "sha256-e882f80ff25a9f15222e74c1b352936add9d4f0c01cb902fb85cdfa843d24298"
+        "fileHash": "sha256-0d8234eab80ddbd5f1c1e24cc31ef7015c40f060250c477117fa6c73f9cc3176"
     },
     {
         "url": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/builds/HdMovie2.cs3",
@@ -192,14 +192,14 @@
     {
         "url": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/builds/MultiMovies.cs3",
         "status": 1,
-        "version": 34,
+        "version": 35,
         "name": "MultiMovies",
         "internalName": "MultiMovies",
         "authors": [
             "Xtron"
         ],
         "description": "Indian Multi-language HD Provider",
-        "fileSize": 203464,
+        "fileSize": 205302,
         "repositoryUrl": "https://github.com/MrXtron/CloudStream-Extension",
         "language": "hi",
         "tvTypes": [
@@ -209,7 +209,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/refs/heads/main/Files/Icons/MultiMoviesProvider.png",
         "apiVersion": 1,
-        "fileHash": "sha256-5423601319028e15c8fc3e7f866b59db5690402844707fd5d85d4542d63a0f12"
+        "fileHash": "sha256-db3f14a12ec6642ecfd5f2fab20eb767dd3de94a1b184cdfc21fb91227b98fc0"
     },
     {
         "url": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/builds/RadioIndia.cs3",
@@ -362,7 +362,7 @@
     {
         "url": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/builds/XtronTV.cs3",
         "status": 1,
-        "version": 38,
+        "version": 39,
         "name": "XtronTV",
         "internalName": "XtronTV",
         "authors": [
@@ -370,7 +370,7 @@
             "parmod19"
         ],
         "description": "Ultimate hub for Indian Hindi Daily Soaps & Dramas",
-        "fileSize": 221519,
+        "fileSize": 224327,
         "repositoryUrl": "https://github.com/MrXtron/CloudStream-Extension",
         "language": "hi",
         "tvTypes": [
@@ -378,6 +378,6 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/refs/heads/main/Files/Icons/XtronTV.png",
         "apiVersion": 1,
-        "fileHash": "sha256-2ec8032f01bbbc547722d33ba9116abe864ef90e88aa6af4d279ae3e0bccaf69"
+        "fileHash": "sha256-ea39202d9f2cac247bc482f6e52db8b7d0255784e1946c059e1c591f5f02503e"
     }
 ]
