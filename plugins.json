@@ -52,7 +52,7 @@
         "authors": [
             "Xtron"
         ],
-        "fileSize": 185000,
+        "fileSize": 184620,
         "repositoryUrl": "https://github.com/MrXtron/CloudStream-Extension",
         "language": "hi",
         "tvTypes": [
@@ -62,7 +62,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/refs/heads/main/Files/Icons/HDHUB.png",
         "apiVersion": 1,
-        "fileHash": "sha256-0d8234eab80ddbd5f1c1e24cc31ef7015c40f060250c477117fa6c73f9cc3176"
+        "fileHash": "sha256-def1bef3e0440a779ab3175142e9eea4e525a5af234fefd6c41e2b093720d4aa"
     },
     {
         "url": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/builds/HdMovie2.cs3",
